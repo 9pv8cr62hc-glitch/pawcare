@@ -1,0 +1,148 @@
+body {
+    
+    background-image: url('bb.jpeg');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 30px;
+}
+
+nav a {
+    margin: 0 10px;
+    color: black;
+    text-decoration: none;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.logo h2 {
+    color: #F75C7E;
+    margin: 0;
+}
+
+
+
+header h2 {
+    color: #F75C7E;
+}
+.mini img {
+    width: 45px;
+    height: 45px;
+    background-color: #FFE8EE;
+    border-radius: 50%;
+    padding: 8px;
+}
+header a {
+    color: black;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+h1 {
+    color: #1A2B4A;
+    margin-top: 30px;
+}
+
+p {
+    color: #555;
+}
+
+
+.infos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+.mini {
+    background-color: white;
+    width: 200px;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.mini h3 {
+    color: #F75C7E;
+    font-size: 16px;
+}
+
+
+.box {
+    background-color: white;
+    width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.box.pink {
+    background-color: red;
+    text-align: center;
+}
+
+.box.pink h2 {
+    color: #F75C7E;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #F75C7E;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+footer {
+    background-color: #2B2B2B;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+    .infos {
+        flex-direction: column;
+        align-items: center;
+    }
+    .mini {
+        width: 90%;
+    }
+    .box {
+        width: 90%;
+    }
+    header a {
+        display: block;
+        margin: 5px;
+    }
+}

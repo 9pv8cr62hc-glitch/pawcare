@@ -1,0 +1,76 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background-color: #FFF5F7; }
+
+
+header { display: flex; justify-content: space-between; align-items: center; padding: 12px 50px; background-color: white; }
+.logo { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: bold; }
+.logo img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; }
+.logo span { display: block; font-size: 9px; color: #E87A9E; letter-spacing: 2px; font-weight: normal; }
+nav a { margin: 0 10px; text-decoration: none; color: black; font-size: 15px; }
+nav a.active { color: #E87A9E; font-weight: bold; border-bottom: 2px solid #E87A9E; }
+.btn { background-color: #F75C7E; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: bold; white-space: nowrap; }
+
+
+.animals { text-align: center; padding: 40px 50px; background-color: #FFF5F7; }
+.pill { display: inline-block; background-color: white; color: #F75C7E; padding: 8px 18px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+.animals h1 { font-size: 44px; margin: 15px 0; color: #1A2B4A; }
+.animals h1 span { color: #F75C7E; font-style: italic; font-family: Georgia, serif; }
+.sub { color: #777; margin-bottom: 30px; line-height: 1.5; }
+
+/* CARDS */
+.cards { display: flex; gap: 18px; justify-content: center; }
+.card { background-color: white; width: 250px; border-radius: 15px; padding: 12px; text-align: left; position: relative; }
+.card .main { width: 100%; height: 200px; border-radius: 12px; object-fit: cover; }
+.icon { width: 45px; height: 45px; background-color: #FFE8EE; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-top: -25px; margin-left: 5px; border: 3px solid white; position: relative; }
+.icon img { width: 25px; height: 25px; object-fit: contain; }
+.card h3 { font-size: 20px; margin: 10px 0 6px 0; color: #1A2B4A; }
+.card p { color: #777; font-size: 13px; line-height: 1.5; }
+.btn-small { display: inline-block; margin-top: 15px; background-color: #FFE8EE; color: #F75C7E; padding: 8px 16px; border-radius: 20px; text-decoration: none; font-size: 13px; font-weight: bold; }
+
+.cards {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(247, 92, 126, 0.25);
+}
+
+.card:hover .btn-small {
+    background-color: #F75C7E;
+    color: white;
+}
+
+.card .main {
+    transition: all 0.3s ease;
+}
+
+.card:hover .main {
+    transform: scale(1.03);
+}
+
+.bottom { display: flex; justify-content: space-around; background-color: #FFE8EE; border-radius: 15px; padding: 20px; margin-top: 30px; text-align: left; }
+.bottom > div { display: flex; gap: 10px; align-items: center; }
+.bottom img { width: 45px; height: 45px; background-color: white; border-radius: 50%; padding: 9px; object-fit: contain; }
+.bottom p { color: #777; font-size: 12px; }
+
+
+footer { background-color: #2B2B2B; color: white; text-align: center; padding: 15px; }
+
+
+@media (max-width: 768px) {
+    header { flex-direction: column; gap: 12px; padding: 15px 20px; }
+    .animals { padding: 30px 20px; }
+    .animals h1 { font-size: 32px; }
+    .cards { flex-direction: column; align-items: center; }
+    .card { width: 100%; max-width: 380px; }
+    .bottom { flex-direction: column; gap: 15px; }
+}
